@@ -33,3 +33,7 @@ Tav Messenger uses cryptographic identities and public-key-derived addresses for
 These documents describe the v5.0.10 architecture at a public overview level. They are not a complete interoperability specification or independent security certification.
 
 The application implementation is maintained privately. Publication of this documentation does not grant a license to proprietary application source code.
+
+## Official releases
+
+Visit the [Tav Messenger Release Center](https://github.com/TavMessenger/tav-releases) for version history, installation guidance and approved download information.
